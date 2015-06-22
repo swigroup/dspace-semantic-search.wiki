@@ -1,4 +1,11 @@
-[foo](#Examples)
+[Video Tutorial](#video-tutorial)  
+[Introduction](#introduction)  
+[How to Formulate a Semantic Query](#how-to-formulate-a-semantic-query)  
+[Examples](#examples)  
+[Other Tabs](#other-tabs)  
+[Results](#results)  
+[The Navigation Pane](#the-navigation-pane)  
+
 
 ## VideoTutorial 
 
