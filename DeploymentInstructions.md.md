@@ -1,5 +1,10 @@
 # Deployment Instructions for Semantic Search v2.x #
 
+[Installation](#installation)  
+[Metadata Export](#metadata export)  
+[Linked Data REST Service](#linked-data-rest-service)  
+[Requirements](#requirements)  
+[Reasoner Configuration](#reasoner configuration)  
 
 
 
