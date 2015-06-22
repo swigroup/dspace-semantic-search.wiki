@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](Home)  
 [Deployment Instructions](DeploymentInstructions.md)  
 [Demo](http://swig.hpclab.ceid.upatras.gr/dspace-ss-demo)  
 [Documentation & Videos](Documentation.md)  
