@@ -53,7 +53,7 @@ This is a fully editable text area that leaves at your responsibility the creati
 
 **Step 5 (S5):** This is the final step where you can finally submit your query. Just press the "_Search_" button and then all matching results will appear below the Semantic Search interface, in the form of a table.
 
-## Examples 
+### Examples ###
 
 > _for more examples take a look at [this document](http://swig.hpclab.ceid.upatras.gr/SSEvaluationAppendix?action=AttachFile&do=get&target=QueryExamples.pdf)_
 
