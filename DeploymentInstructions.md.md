@@ -24,7 +24,7 @@ There are the following options for incorporating Semantic Search facility in DS
 ```
 [dspace-source]$ git apply <patch_file_name>
 ```
-> Next, you should rebuild DSpace. In linux, this should be something like<sup>1</sup>:
+Next, you should rebuild DSpace. In linux, this should be something like<sup>1</sup>:
 ```
  cd [dspace-source]/dspace 
  mvn clean package
@@ -32,9 +32,9 @@ There are the following options for incorporating Semantic Search facility in DS
  ant -Dconfig=[dspace]/config/dspace.cfg init_configs
  ant –Dconfig=[dspace]/config/dspace.cfg update
 ```
-> _<sup>1</sup>Note that for DSpace 1.8.2 the 'mvn clean package' command needs to run from the root [dspace-source] directory._
+_<sup>1</sup>Note that for DSpace 1.8.2 the 'mvn clean package' command needs to run from the root [dspace-source] directory._
 
-> Finally, restart your servlet container. If everything went OK, you should be able to see Semantic Search at: `http://[dspace.jspui.URL]/semantic-search`
+Finally, restart your servlet container. If everything went OK, you should be able to see Semantic Search at: `http://[dspace.jspui.URL]/semantic-search`
 
   * You can also directly fetch the  whole DSpace modified version by the corresponding tag. For example, for _SSv2.2_:
 ```
@@ -46,7 +46,7 @@ git fetch origin refs/tags/SSv2.2:refs/tags/SSv2.2
 ```
 git clone https://code.google.com/p/dspace-semantic-search/
 ```
-> For the two cases above, you should install DSpace anew, as per [documentation](https://wiki.duraspace.org/display/DSDOC/Installation).
+For the two cases above, you should install DSpace anew, as per [documentation](https://wiki.duraspace.org/display/DSDOC/Installation).
 
 
 ### Metadata Export ###
