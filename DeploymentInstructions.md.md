@@ -25,7 +25,7 @@ _[ChangeLog](http://dspace-semantic-search.googlecode.com/git/dspace-semantic-ap
 ### Installation ###
 There are the following options for incorporating Semantic Search facility in DSpace:
 
-  * You can [download](http://drive.google.com/folderview?id=0B1p36oSm62skTFlNSjB0NDg2cDQ&usp=sharing) the current release of the patch depending on your DSpace version. Suppose you have a freshly installed and working DSpace installation. Then to apply the patch in git:
+  * You can download the current release of the patch depending on your DSpace version for the [releases section](https://github.com/swigroup/dspace-semantic-search/releases). Suppose you have a freshly installed and working DSpace installation. Then to apply the patch in git:
 ```
 [dspace-source]$ git apply <patch_file_name>
 ```
