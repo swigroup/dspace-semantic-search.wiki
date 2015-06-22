@@ -1,4 +1,3 @@
-# Deployment Instructions for Semantic Search v2.x #
 
 [Installation](#installation)  
 [Metadata Export](#metadata export)  
