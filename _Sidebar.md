@@ -1,0 +1,8 @@
+[Deployment Instructions](DeploymentInstructions.md)  
+[Demo](http://swig.hpclab.ceid.upatras.gr/dspace-ss-demo)  
+[Documentation & Videos](Documentation.md)  
+[Current Master Installation](http://apollo.hpclab.ceid.upatras.gr:8000/jspui-master)  
+[ChangeLog](http://dspace-semantic-search.googlecode.com/git/dspace-semantic-api/changelog.txt)  
+[Discussion Group](http://groups.google.com/group/dspace-semantic-search)  
+[Fact Sheet](http://dspace-semantic-search.googlecode.com/files/poster-final-A3.pdf)  
+[More Info](https://wiki.duraspace.org/display/DSPACE/Kotsomit) 
