@@ -7,7 +7,7 @@ _**Support us on [Bountysource](https://www.bountysource.com/teams/dspace-semant
 | [News and Updates](dspace-semantic-search.blogspot.com) | [Deployment Instructions](DeploymentInstructions.md) | 
 [Documentation & Videos](Documentation.md) | [Demo](http://swig.hpclab.ceid.upatras.gr/dspace-ss-demo) | [Current Master Installation](http://apollo.hpclab.ceid.upatras.gr:8000/jspui-master) |
  [ChangeLog](http://dspace-semantic-search.googlecode.com/git/dspace-semantic-api/changelog.txt) | 
- [Fact Sheet](http://dspace-semantic-search.googlecode.com/files/poster-final-A3.pdf) |
+ [Fact Sheet](https://github.com/swigroup/dspace-semantic-search/files/287/poster-final-A3.pdf) |
 
 **Semantic Search** allows intelligent search of **DSpace** content, using Semantic Web technologies. It does not affect the original DSpace data model, but acts as a **plug-in** that leverages existing metadata to provide inference-based knowledge discovery, retrieval and navigation on top of DSpace.
 
