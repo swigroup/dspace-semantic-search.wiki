@@ -4,5 +4,5 @@
 [Documentation & Videos](Documentation.md)  
 [Demo](http://swig.hpclab.ceid.upatras.gr/dspace-ss-demo)  
 [Current Master Installation](http://apollo.hpclab.ceid.upatras.gr:8000/jspui-master)  
-[ChangeLog](http://dspace-semantic-search.googlecode.com/git/dspace-semantic-api/changelog.txt)  
+[ChangeLog](https://github.com/swigroup/dspace-semantic-search/blob/master/dspace-semantic-api/changelog.txt)  
 [Fact Sheet](https://github.com/swigroup/dspace-semantic-search/files/287/poster-final-A3.pdf)  
