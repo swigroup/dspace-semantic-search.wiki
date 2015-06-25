@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](Home)  
 [News and Updates](http://dspace-semantic-search.blogspot.com)  
 [Deployment Instructions](DeploymentInstructions.md)  
 [Documentation & Videos](Documentation.md)  
