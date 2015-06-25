@@ -11,7 +11,7 @@ _**Support us on [Bountysource](https://www.bountysource.com/teams/dspace-semant
 
 > _View current releases and notes at the [releases section](https://github.com/swigroup/dspace-semantic-search/releases)_
 
-**Semantic Search** allows intelligent search of **DSpace** content, using Semantic Web technologies. It does not affect the original DSpace data model, but acts as a **plug-in** that leverages existing metadata to provide inference-based knowledge discovery, retrieval and navigation on top of DSpace.
+**Semantic Search** allows intelligent search of **DSpace** content, using Semantic Web technologies and **Linked Data**. It does not affect the original DSpace data model, but acts as a **plug-in** that leverages existing metadata to provide inference-based knowledge discovery, retrieval and navigation on top of DSpace.
 
 ![https://github.com/swigroup/dspace-semantic-search.images/blob/master/intro-screen.jpg](https://github.com/swigroup/dspace-semantic-search.images/blob/master/intro-screen.jpg)
 
