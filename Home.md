@@ -1,7 +1,7 @@
 
 _**Help us improve Semantic Search for DSpace! Take this [survey](http://goo.gl/Zt0aP)**_
 
-_**Support us on [Bountysource](https://www.bountysource.com/teams/dspace-semantic-search)**_
+_**Support us on [Bountysource](https://www.bountysource.com/teams/swigroup)**_
 
 ---
 | [News and Updates](dspace-semantic-search.blogspot.com) | [Deployment Instructions](DeploymentInstructions.md) | 
