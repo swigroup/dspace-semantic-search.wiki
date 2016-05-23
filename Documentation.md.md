@@ -27,7 +27,7 @@
 
 Semantic Search is a novel feature that allows "intelligent" search in DSpace, by taking advantage of Semantic Web technologies. Semantic search, in collaboration with the appropriate inference engine, allows for the construction, submission and evaluation of semantic queries. Queries follow a special OWL syntax known as "Manchester syntax", which maps Description Logics symbols to English words and phrases. More information about Manchester syntax can be found [here](http://www.w3.org/TR/owl2-manchester-syntax/).
 
-<img src='http://images.dspace-semantic-search.googlecode.com/git/ss-interface.jpg' width='500' />
+<img src='https://github.com/swigroup/dspace-semantic-search.images/blob/master/ss-interface.jpg' width='500' />
 
 ###How to Formulate a Semantic Query###
 
@@ -35,13 +35,13 @@ Depending on how familiar you are with Manchester syntax, you can choose among t
 
 **1.** In case you are an expert user, accustomed to ontologies and Manchester syntax, you can directly jump to the "_Generated_ _query_" field and type your query there:
 
-<img src='http://images.dspace-semantic-search.googlecode.com/git/ss-gc-interface.jpg' width='500' />
+<img src='https://github.com/swigroup/dspace-semantic-search.images/blob/master/ss-gc-interface.jpg' width='500' />
 
 This is a fully editable text area that leaves at your responsibility the creation of a syntactically correct query. Keep in mind, though, that all provided entities (class names, properties, individuals) should be supplied along with their corresponding prefixes. Hence, don't choose this direct method of query construction until you have a basic knowledge of the underlying ontology.
 
 **2.** If your don't know all syntactic details of Manchester syntax, you can be guided in the creation of your query, by following a step-by-step approach:
 
-<img src='http://images.dspace-semantic-search.googlecode.com/git/ss-cq-interface.jpg' width='500' />
+<img src='https://github.com/swigroup/dspace-semantic-search.images/blob/master/ss-cq-interface.jpg' width='500' />
 
 **Step 1 (S1):** Here, you can either provide a property or a class name. An auto-complete mechanism is triggered as soon as you start typing a word, suggesting names for classes and properties of the loaded ontology. Suggested values are grouped under the title _Types_ -for classes- and _Relations_ -for properties. Mark the check box "_not_" only if you want to declare the negation of the class expression you are going to construct. You don't have to worry about prefixes at this point, they are added automatically by the system during the last step (Step 5). In case you have selected a property name, the subsequent fields become active so you can proceed with Step 2. Otherwise you jump to the last step (Step 5) of the query formulation process.
 
@@ -63,7 +63,7 @@ For example, suppose you want to retrieve a list of all repository items, namely
 
 To perform this search, you need to type (or select) the word "`Item`" in the "_Search for_" field (S1), then press the "_Add term_" button (S4), and finally evaluate your query by requesting a "_Search_" (S5):
 
-<img src='http://images.dspace-semantic-search.googlecode.com/git/simple-query.jpg' width='500' />
+<img src='https://github.com/swigroup/dspace-semantic-search.images/blob/master/simple-query.jpg' width='500' />
 
 If you want to obtain all DSpace items that consist of more than one DSpace-specific types (e.g. they are _both_ a learning object _and_ a book or a paper _and_ a dataset) you need the following query:
 
@@ -71,13 +71,13 @@ If you want to obtain all DSpace items that consist of more than one DSpace-spec
 
 In this case, you need to start with the "_Search_ _for_" field (S1) and seek for the "`type`" relation from the auto-complete suggestion list. Select the "`min`" keyword from the "_Restriction_" drop down menu (S2), type in the "_Expression_" field the phrase "`2 dspace-ont:DspaceType`" (S3), and finally press the "Add term" (S4) and "Search" (S5) buttons successively:
 
-<img src='http://images.dspace-semantic-search.googlecode.com/git/complex-query.jpg' width='500' />
+<img src='https://github.com/swigroup/dspace-semantic-search.images/blob/master/complex-query.jpg' width='500' />
 
 ### Other Tabs ###
 
 The **_Options_** tab includes options that give you the ability to change: a) the ontology against which the search will be performed and b) the underlying reasoner. By default, the Semantic Search service loads your repository's specific ontology and the "Pellet" reasoner. For querying a different ontology, you just need to provide a valid URL of an OWL/OWL 2-compliant ontology in the "_Ontology_" text box. For using a different reasoner, choose among the currently available Pellet, FaCT++ or HermiT from the drop down menu of the "_Reasoner_" field. Press the "_Save options_" button to commit your changes. Pressing "_Reload_" will create a new reasoner object and load a fresh copy of the ontology, but may take some time.
 
-<img src='http://images.dspace-semantic-search.googlecode.com/git/options.gif' width='500' />
+<img src='https://github.com/swigroup/dspace-semantic-search.images/blob/master/options.gif' width='500' />
 
 The **_Advanced topics_** tab is currently inactive and is reserved for future extensions of the system.
 
@@ -89,7 +89,7 @@ Results returned by Semantic Search are not merely DSpace items, as is the case 
 
 Results appear as shown in the next picture (organized in a two-column table):
 
-<img src='http://images.dspace-semantic-search.googlecode.com/git/results.gif' width='400' />
+<img src='https://github.com/swigroup/dspace-semantic-search.images/blob/master/results.gif' width='400' />
 
 The right column (_Value_) contains the retrieved results which are linkable entities. In this case, item Handle IDs are shown. The left column (_Type_) gives a hint about the class to which the entity belongs.
 
@@ -97,7 +97,7 @@ The right column (_Value_) contains the retrieved results which are linkable ent
 
 When you click a result a new page is created on the fly - the navigation pane. This page gives a detailed view of the selected entity and allows navigation among other instances which this entity may be related to:
 
-<img src='http://images.dspace-semantic-search.googlecode.com/git/navigation-pane.gif' width='700' />
+<img src='https://github.com/swigroup/dspace-semantic-search.images/blob/master/navigation-pane.gif' width='700' />
 
 More specifically, through the navigation pane you can obtain detailed reference to the entity's ontological information. You are given information about the:
 
