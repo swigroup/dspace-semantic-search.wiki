@@ -13,7 +13,7 @@ _**Help us improve Semantic Search for DSpace! Take this [survey](http://goo.gl/
 
 ![https://github.com/swigroup/dspace-semantic-search.images/blob/master/intro-screen.jpg](https://github.com/swigroup/dspace-semantic-search.images/blob/master/intro-screen.jpg)
 
-<wiki:gadget url="http://google-code-feed-gadget.googlecode.com/svn/trunk/gadget.xml" up\_feeds="http://dspace-semantic-search.blogspot.gr/atom.xml" width="80%" height="340" up\_maxFeeds="5" up\_gadgetTitle="News & Updates"/>
+
 
 
 ---
