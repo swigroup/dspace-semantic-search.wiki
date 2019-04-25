@@ -1,7 +1,4 @@
 
-_**Help us improve Semantic Search for DSpace! Take this [survey](http://goo.gl/Zt0aP)**_
-
----
 | [News and Updates](http://dspace-semantic-search.blogspot.com) | [Deployment Instructions](DeploymentInstructions.md) | 
 [Documentation & Videos](Documentation.md) | [Demo](http://swig.hpclab.ceid.upatras.gr/dspace-ss-demo) | [Current Master Installation](http://apollo.hpclab.ceid.upatras.gr:8000/jspui-master) |
  [ChangeLog](https://github.com/swigroup/dspace-semantic-search/blob/master/dspace-semantic-api/changelog.txt) | 
